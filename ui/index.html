@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Terraform IaC Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<body>
+
+<div class="bg-animation"></div>
+<div class="grid-overlay"></div>
+
+<div class="dashboard">
+  <header>
+    <h1>Terraform Infrastructure</h1>
+    <p class="subtitle">Advanced IaC Automation Platform</p>
+  </header>
+
+  <section class="cards">
+    <div class="card">
+      <h2>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="10"/>
+          <path d="M12 6v6l4 2"/>
+        </svg>
+        System Status
+      </h2>
+      <p class="status">
+        <span class="status-indicator"></span>
+        <span class="online">Online</span>
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="2" y="3" width="20" height="14" rx="2"/>
+          <path d="M8 21h8M12 17v4"/>
+        </svg>
+        Infrastructure
+      </h2>
+      <ul>
+        <li>Docker Network</li>
+        <li>NGINX Container</li>
+        <li>Volume Mounted UI</li>
+        <li>Health Monitoring</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+          <path d="M2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </svg>
+        Technology Stack
+      </h2>
+      <ul>
+        <li>Terraform</li>
+        <li>Docker</li>
+        <li>NGINX</li>
+        <li>Python</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="actions">
+    <div class="button-group">
+      <button onclick="checkHealth()">
+        <span>Health Check</span>
+      </button>
+      <button onclick="showTime()">
+        <span>System Time</span>
+      </button>
+    </div>
+    <div id="actionOutput"></div>
+  </section>
+
+  <footer>
+    <p>Academic Infrastructure as Code Demonstration • Powered by Modern DevOps</p>
+  </footer>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
