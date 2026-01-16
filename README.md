@@ -78,7 +78,7 @@ python --version
 
 ### 1. Clone or Download the Project
 ```bash
-git clone <repository-url>
+git clone https://github.com/naveenyadav314/project-3-terraform-micro-infra-advanced.git
 cd terraform-micro-infra-advanced
 ```
 
